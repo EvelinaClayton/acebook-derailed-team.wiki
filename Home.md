@@ -1,1 +1,3 @@
-Welcome to the acebook-derailed-team wiki!
+# Welcome to the acebook-derailed-team wiki!
+
+## System diagram goes here...
