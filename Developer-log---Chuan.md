@@ -4,6 +4,8 @@
 
 * Set up and add basic Sign in and Sign up functionality using "clearance" gem.
 
+* Make posts routes _Access Restricted_.
+
 ## _Monday 09/09/2019_
 
 * Add test coverage for project.
