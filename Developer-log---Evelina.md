@@ -1,6 +1,7 @@
 # This is what I have done:
 ```
-We have now forked our own repo and looked at tickets on Trello. We attempted to set-up Heroku, but need to fix the error that appears once logged in. 
+We have now forked our own repo and looked at tickets on Trello. 
+We attempted to set-up Heroku, but need to fix the error that appears once logged in. 
 ```
 # What I have learnt:
 ```
