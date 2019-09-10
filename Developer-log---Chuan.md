@@ -6,6 +6,8 @@
 
 * Make posts routes _Access Restricted_.
 
+* Currently working on setting criteria for password
+
 ## _Monday 09/09/2019_
 
 * Add test coverage for project.
