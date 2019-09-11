@@ -1,5 +1,5 @@
 ## Wednesday 11th September (Morning)
-Today's goal is to research how to allow the user to sign up to Acebook using their Github account and implement this. Another pair in our team set up the signing in feature yesterday, which means I will also need to research that first and understand the documentation regarding the gem they opted with, to set up the feature. 
+Today's goal is to research how to allow the user to sign up to Acebook using their Github account and implement this. Another pair in our team set up the signing in feature yesterday, which means I will also need to research that first and understand the documentation regarding the gem they opted with to set up the feature. 
 
 **What I learned**
 
