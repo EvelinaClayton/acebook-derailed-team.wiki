@@ -1,0 +1,7 @@
+* Wednesday 11th September
+
+What I've learned:
+- Database migration and use of foreign_keys
+- How to revert bad commits
+
+
