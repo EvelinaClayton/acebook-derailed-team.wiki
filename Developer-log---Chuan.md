@@ -2,7 +2,7 @@
 
 * Add "Edit" functionality to Acebook.
 
-* Investigate on implementation of one-to-many data structure in Rails framework.
+* Research on implementation of one-to-many data structure in Rails framework.
 
 ## _Tuesday 10/09/2019_
 
