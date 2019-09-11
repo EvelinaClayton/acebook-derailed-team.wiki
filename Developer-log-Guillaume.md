@@ -14,7 +14,7 @@ Learned about Rails and Rspec with Rails
 ### What I learnt
 How a Rails app and its various components work together.
 
-#Wednesday 11th
+# Wednesday 11th
 
 ### What I did
 Had the posts being displayed line by line
