@@ -14,6 +14,7 @@ Basic intro to Rails and how to download it.
 * Wednesday the 11th September*
 
 *This is what I have done:*
+
 Led the stand-up and retro meetings for our team
 Updated our database layout to include foreign_key 
 
