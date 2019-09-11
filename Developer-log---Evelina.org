@@ -7,6 +7,21 @@ We attempted to set-up Heroku, but need to fix the error that appears once logge
 
 *What I have learnt:*
 
-What's the role of a 'SCRUM Master'
-What's Heroku and the purpose of it
-Basic intro to Rails and how to download it
+What's the role of a 'SCRUM Master'.
+What's Heroku and the purpose of it.
+Basic intro to Rails and how to download it.
+
+* Wednesday the 11th September*
+
+*This is what I have done:*
+Led the stand-up and retro meetings for our team
+Updated our database layout to include foreign_key 
+
+
+*What I have learnt:*
+
+Database migration and use of foreign_keys
+How to revert bad commits
+SCRUM master duties and how to manage the Trello board
+
+
