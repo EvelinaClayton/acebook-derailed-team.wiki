@@ -11,7 +11,7 @@ What's the role of a 'SCRUM Master'.
 What's Heroku and the purpose of it.
 Basic intro to Rails and how to download it.
 
-* Wednesday the 11th September*
+* Wednesday the 11th September
 
 *This is what I have done:*
 
