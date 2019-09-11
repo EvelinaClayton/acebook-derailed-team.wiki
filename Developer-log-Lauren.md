@@ -7,7 +7,7 @@ Today's goal is to research how to allow the user to sign up to Acebook using th
 Today we went through the ruby on rails guide and got our heads around exactly what was in our repo so that we could start developing Acebook. We set up a route so that the user has the ability to create a new posts. We also ordered posts in chronological order and added a time stamp to each.
 
 **What I learned**
-* To take my time and read documentation first (try not to guess without understanding).
-* Ruby on rails and using rspec with rails.
-* Routing with rails.
+- To take my time and read documentation first (try not to guess without understanding).
+- Ruby on rails and using rspec with rails.
+- Routing with rails.
 
