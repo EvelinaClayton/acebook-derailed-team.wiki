@@ -4,7 +4,7 @@
 
 * Studying on how to do Rspec testing in Rails framework.
 
-* Studying testing techniques such as Factory and Fixture.
+* Studying testing concepts such as Factory and Fixture.
 
 ## _Wednesday 11/09/2019_
 
