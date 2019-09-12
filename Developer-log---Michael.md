@@ -10,7 +10,7 @@ Alot about scrum, and how to break up user requirements
 How useful and of day retros can be
 
 
-Tuesday 10th September
+Tuesday 10/09/2019
 ----------------------
 **What Have I done**
 Went through final steps to setup Heruko
@@ -21,8 +21,9 @@ Tidied up the tickets for new Scrum Master
 More about Heruko 
 Purpose of Circle CI
 
-Wednesday 11th of September
 
+Wednesday 11/09/2019
+--------------------
 **What Have I done**
 Spent all day on Circle CI, learning and trying to implement
 
