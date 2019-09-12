@@ -2,7 +2,9 @@
 
 * Update README to include instruction on how to set up for testing so that Rspec tests will not fail due to authentication process.
 
-* Studying on how to do Rspec testing in Rails framework
+* Studying on how to do Rspec testing in Rails framework.
+
+* Studying testing techniques such as Factory and Fixture.
 
 ## _Wednesday 11/09/2019_
 
