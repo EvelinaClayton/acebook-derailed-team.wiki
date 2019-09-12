@@ -1,1 +1,0 @@
-Long day testing Circle Ci and trying to get it up and running.  Was not very successful but did make progress, at the end of the day I rated it a 2 out of 10.
