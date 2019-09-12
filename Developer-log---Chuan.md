@@ -1,3 +1,9 @@
+## _Wednesday 12/09/2019_
+
+* Update README to include instruction on how to set up for testing so that Rspec tests will not fail due to authentication process.
+
+* Studying on how to do Rspec testing in Rails framework
+
 ## _Wednesday 11/09/2019_
 
 * Add "Edit" functionality to Acebook.
