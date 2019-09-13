@@ -1,3 +1,16 @@
+* Friday the 13th September
+
+*This is what I have done:*
+
+Finished the ticket to let users to delete their posts
+
+*What I have learnt:*
+
+How to switch between branches
+
+How to merge and approve new pull requests/branches
+
+
 * Wednesday the 11th September
 
 *This is what I have done:*
