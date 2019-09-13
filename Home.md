@@ -1,4 +1,4 @@
-## Follow these steps before you do Rspec test for the first time
+## For developers, the following steps has been done to make sure Rspec tests do not fail due to authentication process by Clearance gem
 
 1. Install `factory_bot_rails` and `rails-controller-testing` by adding the following to both development and test group in Gemfile
 
