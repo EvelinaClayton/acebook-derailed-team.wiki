@@ -1,3 +1,11 @@
+## _Wednesday 13/09/2019_
+
+* Working on controller specs for "Edit post" functionality.
+
+* Continue study on how to do Rspec testing in Rails framework.
+
+* Update README and Wiki Page.
+
 ## _Wednesday 12/09/2019_
 
 * Update README to include instruction on how to set up for testing so that Rspec tests will not fail due to authentication process.
