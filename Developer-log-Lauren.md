@@ -1,7 +1,15 @@
+## Monday 16th September (Afternoon)
+The main goal today for out group is to write tests for our code and add documentation about our application before we implement any more features. 
+
+**What I learned** 
+- To always TDD our code. 
+- To complete documentation as we go.
+
 ## Friday 13th September (Morning)
+I learned about the rails framework in more detail.
 
 **What I learned**
-- The MVC of a rails application
+- The MVC (Model View Controller) pattern of a rails application
 
 ## Wednesday 11th September (Morning)
 Today's goal is to research how to allow the user to sign up to Acebook using their Github account and implement this. Another pair in our team set up the signing in feature yesterday, which means I will also need to research that first and understand the documentation regarding the gem they opted with to set up the feature. 
