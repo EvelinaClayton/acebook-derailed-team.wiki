@@ -1,5 +1,5 @@
 ## Monday 16th September (Afternoon)
-The main goal today for out group is to write tests for our code and add documentation about our application before we implement any more features. 
+The main goal today for our group, is to write tests for our code and add documentation about our application before we implement any more features. 
 
 **What I learned** 
 - To always TDD our code. 
