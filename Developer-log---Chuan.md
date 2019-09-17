@@ -1,3 +1,9 @@
+## _Wednesday 16/09/2019_
+
+* Add controller, view and feature specs for 'editing post' functionality.
+
+* Studying on using factory with association.
+
 ## _Wednesday 13/09/2019_
 
 * Working on controller specs for "Edit post" functionality.
