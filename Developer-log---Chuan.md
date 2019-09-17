@@ -4,6 +4,10 @@
 
 * Studying on using factory with association.
 
+* Remove unnecessary tests from project and re-enable test coverage in Rspec.
+
+* Remove 'forgot password' link which is not needed.
+
 ## _Wednesday 13/09/2019_
 
 * Working on controller specs for "Edit post" functionality.
