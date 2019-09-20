@@ -1,3 +1,15 @@
+## _Wednesday 18/09/2019_
+
+* Add 'wall' MVC model to the project.
+
+* Modify post controller to allow posting on other user's wall.
+
+* Modify post controller to display posts belong to the wall.
+
+## _Wednesday 17/09/2019_
+
+* Add password validate in signing up page.
+
 ## _Wednesday 16/09/2019_
 
 * Add controller, view and feature specs for 'editing post' functionality.
