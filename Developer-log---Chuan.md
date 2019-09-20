@@ -1,3 +1,13 @@
+## _Wednesday 20/09/2019_
+
+* Add page showing list of users.
+
+* Add navigation links in multiple pages.
+
+* Fixed all broken tests due to the addition above.
+
+* Make posts display the author of the post.
+
 ## _Wednesday 19/09/2019_
 
 * Add more tests related to the wall MVC.
