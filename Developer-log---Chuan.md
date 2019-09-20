@@ -1,3 +1,7 @@
+## _Wednesday 19/09/2019_
+
+* Add more tests related to the wall MVC.
+
 ## _Wednesday 18/09/2019_
 
 * Add 'wall' MVC model to the project.
